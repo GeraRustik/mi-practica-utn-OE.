@@ -1,0 +1,4 @@
+__pycache__/
+.ipynb_checkpoints/
+*.log
+*.csv   # opcional si no quieren subir datos pesados
